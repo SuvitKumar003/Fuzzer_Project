@@ -1,0 +1,112 @@
+{
+  "metadata": {
+    "timestamp": "2025-11-14T07:55:23.767533",
+    "duration_seconds": 175.67,
+    "gpu_config": {
+      "GPU": "Tesla T4",
+      "Compute": "7.5",
+      "MaxThreads": "1024",
+      "MaxBlocks": "2147483647",
+      "SharedMem": "48 KB",
+      "Registers": "65536"
+    }
+  },
+  "summary": {
+    "total_tests": 122,
+    "passed": 121,
+    "failed": 1,
+    "crashed": 0,
+    "timeouts": 0,
+    "success_rate": 99.18
+  },
+  "coverage": {
+    "patterns_tested": [
+      "no_divergence",
+      "atomic_ops",
+      "warp_divergence",
+      "no_conflict",
+      "uncoalesced",
+      "bank_conflict"
+    ],
+    "optimization_levels": 6,
+    "config_mutations": 46
+  },
+  "performance": [
+    {
+      "test": "no_opt",
+      "time_ms": 216.245,
+      "flags": "-O0"
+    },
+    {
+      "test": "basic_opt",
+      "time_ms": 0.602,
+      "flags": "-O1"
+    },
+    {
+      "test": "default_opt",
+      "time_ms": 0.469,
+      "flags": "-O2"
+    },
+    {
+      "test": "aggressive_opt",
+      "time_ms": 0.51,
+      "flags": "-O3"
+    },
+    {
+      "test": "fast_math",
+      "time_ms": 20.842,
+      "flags": "-O3 --use_fast_math"
+    },
+    {
+      "test": "debug_info",
+      "time_ms": 95.026,
+      "flags": "-O3 -lineinfo"
+    },
+    {
+      "test": "uncoalesced",
+      "time_ms": 17.939,
+      "category": "memory"
+    },
+    {
+      "test": "bank_conflict",
+      "time_ms": 14.307,
+      "category": "memory"
+    },
+    {
+      "test": "no_conflict",
+      "time_ms": 15.718,
+      "category": "memory"
+    },
+    {
+      "test": "warp_divergence",
+      "time_ms": 14.249,
+      "category": "memory"
+    },
+    {
+      "test": "no_divergence",
+      "time_ms": 14.715,
+      "category": "memory"
+    },
+    {
+      "test": "low_reg",
+      "registers": 5,
+      "time_ms": 15.458
+    },
+    {
+      "test": "medium_reg",
+      "registers": 20,
+      "time_ms": 14.889
+    },
+    {
+      "test": "high_reg",
+      "registers": 50,
+      "time_ms": 17.369
+    },
+    {
+      "test": "extreme_reg",
+      "registers": 100,
+      "time_ms": 19.294
+    }
+  ],
+  "bugs": []
+}
